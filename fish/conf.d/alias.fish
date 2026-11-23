@@ -18,7 +18,7 @@ alias cls='clear'
 alias dir='dir --color=auto'
 alias f="find . | grep "
 alias fixpacman="doas rm -rf /var/lib/pacman/db.lck"
-alias gc1='git clone --depth=1'
+alias gcr1='git clone --depth=1 --recurse-submodules'
 alias gitsubmodupd='git submodule update --init --recursive'
 alias gp='gpul'
 alias gpul='git pull'
